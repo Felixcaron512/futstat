@@ -1,0 +1,19 @@
+services:
+  futstat:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      ADMIN_PASSWORD: "change-moi"
+      APP_TZ: "America/Toronto"
+      # AUTO_LIVE_MINUTES: "90"          # match « en direct » à l'heure de la partie (0 = désactivé)
+      # Connexion Oracle (OIDC) — voir README :
+      # PUBLIC_URL: "https://futstat.exemple.org"
+      # OIDC_ISSUER: "https://idcs-xxxxxxxx.identity.oraclecloud.com"
+      # OIDC_CLIENT_ID: "..."
+      # OIDC_CLIENT_SECRET: "..."
+      # SOURCE_URL: "https://..."
+      # CONTACT_EMAIL: "contact@exemple.org"
+    volumes:
+      - ./data:/app/data

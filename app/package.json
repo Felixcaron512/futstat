@@ -1,0 +1,12 @@
+{
+  "name": "futstat",
+  "version": "1.4.0",
+  "description": "FutStat — suivi des équipes de futsal scolaire (phase de test)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js && node test-api.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}
